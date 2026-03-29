@@ -11,7 +11,7 @@ import SwiftUI
 struct FormVerifierApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainView()
         }
     }
 }
